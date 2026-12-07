@@ -1,0 +1,20 @@
+{
+  "name": "mr_proper",
+  "package": "mr-proper",
+  "version": "1.0.0",
+  "title": "مكتبة mr_proper — مكتبة mr_proper للغة APL للغة APL",
+  "description": "مكتبة mr_proper للغة APL. كلمات عربية للغة APL تلف حزمة mr_proper.",
+  "entry": "mr_proper_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "mr-proper"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "mr_proper"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-mr_proper"
+}
